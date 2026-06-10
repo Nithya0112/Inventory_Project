@@ -3,8 +3,8 @@ import axios from "axios";
 import "./App.css";
 
 function App() {
-  const API_URL = "http://localhost:5149/api/products";
-
+  //const API_URL = "http://localhost:5149/api/products";
+const API_URL = "http://backend:8080/api/products";
   const [products, setProducts] = useState([]);
   const [name, setName] = useState("");
   const [price, setPrice] = useState("");
